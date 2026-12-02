@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff">
   <title>Name - Profile &amp; settings</title>
   <style>
-    /* Mobile-first version of the supplied Name wireframe. */
+    
     :root { font-family: Arial, Helvetica, sans-serif; color:#303030; background:#fff; }
     * { box-sizing:border-box; }
     body { margin:0; }
@@ -92,7 +92,7 @@
     </nav>
   </div>
 
-  <!-- Demo dialogs. Account actions require a Flask API for production. -->
+  
   <dialog id="edit-dialog" aria-labelledby="edit-title">
     <form id="edit-form">
       <h2 id="edit-title">Edit profile</h2><p>Update the details shown on your profile.</p>
@@ -145,7 +145,7 @@
   <div id="toast" class="hidden" role="status" aria-live="polite"></div>
 
   <script>
-    // Browser-only demo state. Replace with authenticated Flask API requests later.
+    
     const $ = id => document.getElementById(id);
     const defaults = { name:'Name', email:'Name@gmail.com', expiry:true, streak:false, leaderboard:false, days:'2', quietStart:'22:00', quietEnd:'08:00', hidden:false, team:'' };
     let state;
